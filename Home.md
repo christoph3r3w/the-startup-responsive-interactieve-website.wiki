@@ -17,3 +17,7 @@ Definition of done
 * Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 * Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
 * De website staat op Github en heeft een live url
+
+
+***
+[analyze](https://github.com/christoph3r3w/the-startup-responsive-interactieve-website/wiki/1.Analyze) 👉🏿
