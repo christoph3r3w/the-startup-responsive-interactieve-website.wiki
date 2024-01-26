@@ -1,12 +1,6 @@
 Welcome to the the-startup-responsive-interactieve-website wiki for the website for Unc inc
 
 
-* Analyze 
-* Design
-* Build
-* Integrate
-* Test
-
 
 Definition of done 
 
